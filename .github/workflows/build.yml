@@ -33,11 +33,33 @@ jobs:
       - name: Build
         run: mvn -B -DskipTests package
 
+      - name: Prepare downloadable jar
+        run: |
+          mkdir -p dist
+          cp target/drawio-tika-parser-*.jar dist/drawio-tika-parser.jar
+
       - name: Upload build artifact
         uses: actions/upload-artifact@v4
         with:
-          name: drawio-tika-parser
-          path: target/drawio-tika-parser-*.jar
+          name: drawio-tika-parser.jar
+          path: dist/drawio-tika-parser.jar
+
+      - name: Move latest-main tag to this commit
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          git tag -f latest-main "$GITHUB_SHA"
+          git push -f origin latest-main
+
+      - name: Publish latest main jar
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest-main
+          name: Latest main build
+          body: Automatically updated from the latest commit on main.
+          prerelease: true
+          make_latest: false
+          files: dist/drawio-tika-parser.jar
 
       - name: Upload release artifact
         if: startsWith(github.ref, 'refs/tags/') || github.event_name == 'release'
