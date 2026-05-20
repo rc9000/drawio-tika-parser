@@ -1,0 +1,195 @@
+<mxGraphModel background="#FFFFFF" grid="1" guides="1" style="default-style2">
+  <root>
+    <mxCell id="0" />
+    <mxCell id="mm5dpmA8eDRE" parent="0" value="I can haz snacks?" />
+    <mxCell id="2" parent="mm5dpmA8eDRE" style="shape=rect;shadow=0;strokeWidth=2;fillColor=#DDE6F1;strokeColor=#0B599F;opacity=100.0;html=1;nl2Br=0;verticalAlign=middle;align=center;spacingLeft=10.4;spacingRight=6;whiteSpace=wrap;gliffyId=0;" value="Ceiling cat approves" vertex="1">
+      <mxGeometry as="geometry" height="100.0" width="220.0" x="415.0" y="20.0" />
+    </mxCell>
+    <mxCell id="3" parent="mm5dpmA8eDRE" style="shape=rect;shadow=0;strokeWidth=2;fillColor=#DDE6F1;strokeColor=#0B599F;opacity=100.0;html=1;nl2Br=0;verticalAlign=middle;align=center;spacingLeft=10.4;spacingRight=6;whiteSpace=wrap;gliffyId=4;" value="Keyboard nap in progress" vertex="1">
+      <mxGeometry as="geometry" height="100.0" width="220.0" x="415.0" y="180.0" />
+    </mxCell>
+    <mxCell id="4" parent="mm5dpmA8eDRE" style="shape=rect;shadow=0;strokeWidth=2;fillColor=#DDE6F1;strokeColor=#0B599F;opacity=100.0;html=1;nl2Br=0;verticalAlign=middle;align=center;spacingLeft=11.2;spacingRight=6;whiteSpace=wrap;gliffyId=6;" value="If I fits I sits" vertex="1">
+      <mxGeometry as="geometry" height="100.0" width="260.0" x="540.0" y="360.0" />
+    </mxCell>
+    <mxCell id="5" parent="mm5dpmA8eDRE" style="shape=rect;shadow=0;strokeWidth=2;fillColor=#DDE6F1;strokeColor=#0B599F;opacity=100.0;html=1;nl2Br=0;verticalAlign=middle;align=center;spacingLeft=10.4;spacingRight=6;whiteSpace=wrap;gliffyId=8;" value="No take, only throw" vertex="1">
+      <mxGeometry as="geometry" height="100.0" width="220.0" x="20.0" y="360.0" />
+    </mxCell>
+    <mxCell id="6" parent="mm5dpmA8eDRE" style="shape=rect;shadow=0;strokeWidth=2;fillColor=#DDE6F1;strokeColor=#0B599F;opacity=100.0;html=1;nl2Br=0;verticalAlign=middle;align=center;spacingLeft=10.4;spacingRight=6;whiteSpace=wrap;gliffyId=10;" value="Zoomies loading" vertex="1">
+      <mxGeometry as="geometry" height="100.0" width="220.0" x="280.0" y="360.0" />
+    </mxCell>
+    <mxCell edge="1" id="7" parent="mm5dpmA8eDRE" source="3" style="shape=filledEdge;strokeWidth=2;strokeColor=#0B599F;fillColor=none;startArrow=none;startFill=0;startSize=6;endArrow=block;endFill=1;endSize=6;rounded=1;html=1;nl2Br=0;gliffyId=12;edgeStyle=orthogonalEdgeStyle;" target="4">
+      <mxGeometry as="geometry" height="60.0" relative="1" width="2.0">
+        <Array as="points">
+          <mxPoint x="583.0" y="280.0" />
+          <mxPoint x="583.0" y="320.0" />
+          <mxPoint x="670.0" y="320.0" />
+          <mxPoint x="670.0" y="360.0" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="8" parent="7" style="text;html=1;nl2Br=0;points=[];labelBackgroundColor=#FFFFFF;html=1;nl2Br=0;verticalAlign=middle;align=center;spacingLeft=0.0;spacingRight=0;gliffyId=71;" value="Meow manager review" vertex="1">
+      <mxGeometry as="geometry" relative="1" x="-0.1333333333333333">
+        <mxPoint as="offset" x="-0.0" />
+      </mxGeometry>
+    </mxCell>
+    <mxCell edge="1" id="9" parent="mm5dpmA8eDRE" source="3" style="shape=filledEdge;strokeWidth=2;strokeColor=#0B599F;fillColor=none;startArrow=none;startFill=0;startSize=6;endArrow=block;endFill=1;endSize=6;rounded=1;html=1;nl2Br=0;gliffyId=13;edgeStyle=orthogonalEdgeStyle;" target="5">
+      <mxGeometry as="geometry" height="65.0" relative="1" width="189.0">
+        <Array as="points">
+          <mxPoint x="439.0" y="280.0" />
+          <mxPoint x="439.0" y="304.0" />
+          <mxPoint x="130.0" y="304.0" />
+          <mxPoint x="130.0" y="360.0" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="10" parent="9" style="text;html=1;nl2Br=0;points=[];labelBackgroundColor=#FFFFFF;html=1;nl2Br=0;verticalAlign=middle;align=center;spacingLeft=0.0;spacingRight=0;gliffyId=72;" value="Please admire my&lt;br&gt;loaf" vertex="1">
+      <mxGeometry as="geometry" relative="1" x="-0.028277634961439535">
+        <mxPoint as="offset" x="-0.0" />
+      </mxGeometry>
+    </mxCell>
+    <mxCell edge="1" id="11" parent="mm5dpmA8eDRE" source="3" style="shape=filledEdge;strokeWidth=2;strokeColor=#0B599F;fillColor=none;startArrow=none;startFill=0;startSize=6;endArrow=block;endFill=1;endSize=6;rounded=1;html=1;nl2Br=0;gliffyId=16;edgeStyle=orthogonalEdgeStyle;" target="6">
+      <mxGeometry as="geometry" height="53.0" relative="1" width="192.0">
+        <Array as="points">
+          <mxPoint x="479.4365234375" y="280.0" />
+          <mxPoint x="479.4365234375" y="320.0" />
+          <mxPoint x="390.0" y="320.0" />
+          <mxPoint x="390.0" y="360.0" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="12" parent="11" style="text;html=1;nl2Br=0;points=[];labelBackgroundColor=#FFFFFF;html=1;nl2Br=0;verticalAlign=middle;align=center;spacingLeft=0.0;spacingRight=0;gliffyId=70;" value="Treats? Yes please" vertex="1">
+      <mxGeometry as="geometry" relative="1">
+        <mxPoint as="offset" />
+      </mxGeometry>
+    </mxCell>
+    <mxCell edge="1" id="13" parent="mm5dpmA8eDRE" source="2" style="shape=filledEdge;strokeWidth=2;strokeColor=#0B599F;fillColor=none;startArrow=none;startFill=0;startSize=6;endArrow=block;endFill=1;endSize=6;rounded=1;html=1;nl2Br=0;gliffyId=18;edgeStyle=orthogonalEdgeStyle;" target="3">
+      <mxGeometry as="geometry" height="18.0" relative="1" width="1.0">
+        <Array as="points">
+          <mxPoint x="525.0" y="120.0" />
+          <mxPoint x="525.0" y="140.0" />
+          <mxPoint x="525.0" y="160.0" />
+          <mxPoint x="525.0" y="180.0" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="14" parent="13" style="text;html=1;nl2Br=0;points=[];labelBackgroundColor=#FFFFFF;html=1;nl2Br=0;verticalAlign=middle;align=center;spacingLeft=0.0;spacingRight=0;gliffyId=52;" value="Invisible wall detected" vertex="1">
+      <mxGeometry as="geometry" relative="1">
+        <mxPoint as="offset" />
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="15" parent="mm5dpmA8eDRE" style="shape=rect;shadow=0;strokeWidth=2;fillColor=#DDE6F1;strokeColor=#0B599F;opacity=100.0;html=1;nl2Br=0;verticalAlign=middle;align=center;spacingLeft=10.4;spacingRight=6;whiteSpace=wrap;gliffyId=20;" value="Loaf mode enabled" vertex="1">
+      <mxGeometry as="geometry" height="80.0" width="220.0" x="280.0" y="520.0" />
+    </mxCell>
+    <mxCell id="16" parent="mm5dpmA8eDRE" style="shape=rect;shadow=0;strokeWidth=2;fillColor=#DDE6F1;strokeColor=#0B599F;opacity=100.0;html=1;nl2Br=0;verticalAlign=middle;align=center;spacingLeft=10.4;spacingRight=6;whiteSpace=wrap;gliffyId=24;" value="Tiny toe beans" vertex="1">
+      <mxGeometry as="geometry" height="80.0" width="220.0" x="20.0" y="520.0" />
+    </mxCell>
+    <mxCell edge="1" id="17" parent="mm5dpmA8eDRE" source="6" style="shape=filledEdge;strokeWidth=2;strokeColor=#0B599F;fillColor=none;startArrow=none;startFill=0;startSize=6;endArrow=block;endFill=1;endSize=6;rounded=1;html=1;nl2Br=0;gliffyId=26;edgeStyle=orthogonalEdgeStyle;" target="15">
+      <mxGeometry as="geometry" height="20.0" relative="1" width="1.0">
+        <Array as="points">
+          <mxPoint x="390.0" y="460.0" />
+          <mxPoint x="390.0" y="480.0" />
+          <mxPoint x="390.0" y="500.0" />
+          <mxPoint x="390.0" y="520.0" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="18" parent="17" style="text;html=1;nl2Br=0;points=[];labelBackgroundColor=#FFFFFF;html=1;nl2Br=0;verticalAlign=middle;align=center;spacingLeft=0.0;spacingRight=0;gliffyId=76;" value="Very concern, much meow" vertex="1">
+      <mxGeometry as="geometry" relative="1">
+        <mxPoint as="offset" />
+      </mxGeometry>
+    </mxCell>
+    <mxCell edge="1" id="19" parent="mm5dpmA8eDRE" source="4" style="shape=filledEdge;strokeWidth=2;strokeColor=#0B599F;fillColor=none;startArrow=none;startFill=0;startSize=6;endArrow=block;endFill=1;endSize=6;rounded=1;html=1;nl2Br=0;gliffyId=27;edgeStyle=orthogonalEdgeStyle;" target="23">
+      <mxGeometry as="geometry" height="31.0" relative="1" width="1.0">
+        <Array as="points">
+          <mxPoint x="670.0" y="460.0" />
+          <mxPoint x="670.0" y="480.0111083984375" />
+          <mxPoint x="670.0" y="500.022216796875" />
+          <mxPoint x="670.0" y="520.0333251953125" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="20" parent="19" style="text;html=1;nl2Br=0;points=[];labelBackgroundColor=#FFFFFF;html=1;nl2Br=0;verticalAlign=middle;align=center;spacingLeft=0.0;spacingRight=0;gliffyId=77;" value="Snack protocol engaged" vertex="1">
+      <mxGeometry as="geometry" relative="1">
+        <mxPoint as="offset" />
+      </mxGeometry>
+    </mxCell>
+    <mxCell edge="1" id="21" parent="mm5dpmA8eDRE" source="5" style="shape=filledEdge;strokeWidth=2;strokeColor=#0B599F;fillColor=none;startArrow=none;startFill=0;startSize=6;endArrow=block;endFill=1;endSize=6;rounded=1;html=1;nl2Br=0;gliffyId=28;edgeStyle=orthogonalEdgeStyle;" target="16">
+      <mxGeometry as="geometry" height="29.0" relative="1" width="2.0">
+        <Array as="points">
+          <mxPoint x="130.0" y="460.0" />
+          <mxPoint x="130.0" y="480.0" />
+          <mxPoint x="130.0" y="500.0" />
+          <mxPoint x="130.0" y="520.0" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="22" parent="21" style="text;html=1;nl2Br=0;points=[];labelBackgroundColor=#FFFFFF;html=1;nl2Br=0;verticalAlign=middle;align=center;spacingLeft=0.0;spacingRight=0;gliffyId=132;" value="Purr engine online" vertex="1">
+      <mxGeometry as="geometry" relative="1">
+        <mxPoint as="offset" />
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="23" parent="mm5dpmA8eDRE" style="shape=rect;shadow=0;strokeWidth=2;fillColor=#DDE6F1;strokeColor=#0B599F;opacity=100.0;html=1;nl2Br=0;verticalAlign=middle;align=center;spacingLeft=16.2;spacingRight=6;whiteSpace=wrap;gliffyId=78;" value="Hooman, open door" vertex="1">
+      <mxGeometry as="geometry" height="80.0" width="510.0" x="540.0" y="520.0" />
+    </mxCell>
+    <mxCell id="24" parent="mm5dpmA8eDRE" style="shape=rect;shadow=0;strokeWidth=2;fillColor=#DDE6F1;strokeColor=#0B599F;opacity=100.0;html=1;nl2Br=0;verticalAlign=middle;align=center;spacingLeft=10.4;spacingRight=6;whiteSpace=wrap;gliffyId=81;" value="Door closed again" vertex="1">
+      <mxGeometry as="geometry" height="100.0" width="220.0" x="830.0" y="360.0" />
+    </mxCell>
+    <mxCell edge="1" id="25" parent="mm5dpmA8eDRE" source="3" style="shape=filledEdge;strokeWidth=2;strokeColor=#0B599F;fillColor=none;startArrow=none;startFill=0;startSize=6;endArrow=block;endFill=1;endSize=6;rounded=1;html=1;nl2Br=0;gliffyId=83;edgeStyle=orthogonalEdgeStyle;" target="24">
+      <mxGeometry as="geometry" height="72.0" relative="1" width="241.0">
+        <Array as="points">
+          <mxPoint x="604.0" y="280.0" />
+          <mxPoint x="604.0" y="301.0" />
+          <mxPoint x="940.0" y="301.0" />
+          <mxPoint x="940.0" y="360.0" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="26" parent="25" style="text;html=1;nl2Br=0;points=[];labelBackgroundColor=#FFFFFF;html=1;nl2Br=0;verticalAlign=middle;align=center;spacingLeft=0.0;spacingRight=0;gliffyId=96;" value="Suspicious cucumber alert" vertex="1">
+      <mxGeometry as="geometry" relative="1">
+        <mxPoint as="offset" />
+      </mxGeometry>
+    </mxCell>
+    <mxCell edge="1" id="27" parent="mm5dpmA8eDRE" source="24" style="shape=filledEdge;strokeWidth=2;strokeColor=#0B599F;fillColor=none;startArrow=none;startFill=0;startSize=6;endArrow=block;endFill=1;endSize=6;rounded=1;html=1;nl2Br=0;gliffyId=100;edgeStyle=orthogonalEdgeStyle;">
+      <mxGeometry as="geometry" height="65.0" relative="1" width="1.0">
+        <mxPoint as="targetPoint" x="940.0" y="520.0" />
+        <Array as="points">
+          <mxPoint x="940.0" y="460.0" />
+          <mxPoint x="940.0" y="490.0" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="28" parent="27" style="text;html=1;nl2Br=0;points=[];labelBackgroundColor=#FFFFFF;html=1;nl2Br=0;verticalAlign=middle;align=center;spacingLeft=0.0;spacingRight=0;gliffyId=101;" value="Need more sun puddle" vertex="1">
+      <mxGeometry as="geometry" relative="1">
+        <mxPoint as="offset" />
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="29" parent="mm5dpmA8eDRE" style="shape=document;size=0.2;shadow=0;strokeWidth=2;fillColor=#DDE6F1;strokeColor=#0B599F;opacity=100.0;html=1;nl2Br=0;verticalAlign=middle;align=left;spacingLeft=8.0;spacingRight=6;whiteSpace=wrap;gliffyId=104;" value="Cat tax pending" vertex="1">
+      <mxGeometry as="geometry" height="110.0" width="220.0" x="685.0" y="640.0" />
+    </mxCell>
+    <mxCell edge="1" id="30" parent="mm5dpmA8eDRE" source="23" style="shape=filledEdge;strokeWidth=2;strokeColor=#0B599F;fillColor=none;startArrow=none;startFill=0;startSize=6;endArrow=none;endFill=0;endSize=6;rounded=1;gliffyId=111;edgeStyle=orthogonalEdgeStyle;" target="29">
+      <mxGeometry as="geometry" height="44.0" relative="1" width="129.0">
+        <Array as="points">
+          <mxPoint x="795.0" y="600.0" />
+          <mxPoint x="795.0" y="613.3333129882812" />
+          <mxPoint x="795.0" y="626.6666870117188" />
+          <mxPoint x="795.0" y="640.0" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell edge="1" id="31" parent="mm5dpmA8eDRE" source="3" style="shape=filledEdge;strokeWidth=2;strokeColor=#0B599F;fillColor=none;startArrow=none;startFill=0;startSize=6;endArrow=block;endFill=1;endSize=6;rounded=0;curved=1;edgeStyle=orthogonalEdgeStyle;html=1;nl2Br=0;gliffyId=123;edgeStyle=orthogonalEdgeStyle;">
+      <mxGeometry as="geometry" height="7.0" relative="1" width="616.0">
+        <mxPoint as="targetPoint" x="1050.0" y="560.0" />
+        <Array as="points">
+          <mxPoint x="635.0" y="230.0" />
+          <mxPoint x="1090.0" y="230.0" />
+          <mxPoint x="1090.0" y="560.0" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="32" parent="31" style="text;html=1;nl2Br=0;points=[];labelBackgroundColor=#FFFFFF;html=1;nl2Br=0;verticalAlign=middle;align=center;spacingLeft=0.0;spacingRight=0;gliffyId=129;" value="All your boxes are belong to cat" vertex="1">
+      <mxGeometry as="geometry" relative="1" x="-0.5949685534591195">
+        <mxPoint as="offset" x="-0.0" />
+      </mxGeometry>
+    </mxCell>
+  </root>
+</mxGraphModel>

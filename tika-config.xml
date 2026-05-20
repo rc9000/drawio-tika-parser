@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<properties>
+  <service-loader loadErrorHandler="THROW"/>
+
+  <detectors>
+    <detector class="com.netnea.tika.drawio.DrawioDetector"/>
+    <detector class="org.apache.tika.detect.DefaultDetector"/>
+  </detectors>
+
+  <parsers>
+    <parser class="org.apache.tika.parser.DefaultParser">
+      <mime-exclude>application/vnd.jgraph.mxfile</mime-exclude>
+    </parser>
+
+    <parser class="com.netnea.tika.drawio.DrawioValueParser">
+      <mime>application/vnd.jgraph.mxfile</mime>
+    </parser>
+  </parsers>
+</properties>
